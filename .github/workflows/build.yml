@@ -71,21 +71,21 @@ jobs:
 
       - name: Upload Linux .deb
         if: startsWith(matrix.platform, 'linux')
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: dlcli-${{ matrix.platform }}
           path: '*.deb'
 
       - name: Upload Windows executable
         if: startsWith(matrix.platform, 'win')
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: dlcli-${{ matrix.platform }}
           path: 'dlcli.exe'
 
       - name: Upload macOS executable
         if: startsWith(matrix.platform, 'osx')
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: dlcli-${{ matrix.platform }}
           path: 'dlcli'

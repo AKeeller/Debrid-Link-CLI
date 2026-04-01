@@ -21,43 +21,43 @@ jobs:
          fetch-depth: 0
 
       - name: Download Linux x64 artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dlcli-linux-x64
           path: artifacts/linux-x64
 
       - name: Download Linux ARM artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dlcli-linux-arm
           path: artifacts/linux-arm
 
       - name: Download Linux ARM64 artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dlcli-linux-arm64
           path: artifacts/linux-arm64
 
       - name: Download Windows ARM64 artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dlcli-win-arm64
           path: artifacts/win-arm64
 
       - name: Download Windows artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dlcli-win-x64
           path: artifacts/win-x64
 
       - name: Download macOS x64 artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dlcli-osx-x64
           path: artifacts/osx-x64
 
       - name: Download macOS ARM64 artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: dlcli-osx-arm64
           path: artifacts/osx-arm64
